@@ -1,0 +1,14 @@
+# Django Core
+Django>=4.2.0,<5.0
+
+# Django REST Framework
+# Provides REST API functionality with serializers, viewsets, and authentication
+djangorestframework>=3.14.0
+
+# Filtering Support
+# Enables advanced filtering, searching, and ordering in API endpoints
+django-filter>=23.0
+
+# CORS Headers
+# Required for frontend communication (React app running on different port)
+django-cors-headers>=4.0.0
